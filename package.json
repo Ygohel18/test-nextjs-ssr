@@ -1,14 +1,16 @@
 {
-  "name": "temp-app",
-  "version": "0.1.0",
+  "name": "nextjs-cpanel-gemini-test",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "start:passenger": "node server.js",
     "lint": "eslint"
   },
   "dependencies": {
+    "@next/swc-wasm-nodejs": "^16.3.8",
     "next": "16.3.8",
     "react": "19.2.8",
     "react-dom": "19.2.8"

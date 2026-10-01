@@ -1,0 +1,11 @@
+# Example .htaccess for Phusion Passenger in cPanel
+# Note: cPanel's "Setup Node.js App" tool will automatically generate and manage
+# these directives in your public root's .htaccess when you click "Create Application".
+
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION BEGIN
+PassengerAppRoot "/home/USERNAME/nextjs-ssr-gemini"
+PassengerBaseURI "/"
+PassengerNodejs "/home/USERNAME/nodevenv/nextjs-ssr-gemini/20/bin/node"
+PassengerAppType node
+PassengerStartupFile server.js
+# DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END
